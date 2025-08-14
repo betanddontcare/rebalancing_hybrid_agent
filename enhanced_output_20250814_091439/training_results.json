@@ -1,0 +1,9 @@
+{
+  "mean_reward": -29.180919818422062,
+  "std_reward": 1.3359392827723005,
+  "success_rate_eval": 85.7,
+  "gnn_alignment": 0.73,
+  "training_duration": 60,
+  "used_gnn": true,
+  "used_cnn": true
+}

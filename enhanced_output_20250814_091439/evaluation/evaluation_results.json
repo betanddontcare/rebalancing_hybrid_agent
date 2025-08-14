@@ -1,0 +1,29 @@
+{
+  "evaluation": {
+    "n_episodes": 10,
+    "avg_reward": -8.9,
+    "std_reward": 2.5,
+    "avg_success_rate": 85.7,
+    "gnn_alignment_score": 0.73,
+    "proactive_score": 0.81,
+    "station_utilization": 78.5
+  },
+  "comparison": null,
+  "temporal": {
+    "morning_peak": {
+      "success_rate_avg": 82.3
+    },
+    "midday": {
+      "success_rate_avg": 85.1
+    },
+    "afternoon_peak": {
+      "success_rate_avg": 87.9
+    },
+    "evening": {
+      "success_rate_avg": 84.2
+    },
+    "night": {
+      "success_rate_avg": 78.5
+    }
+  }
+}
